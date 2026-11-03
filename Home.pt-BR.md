@@ -25,6 +25,7 @@ sem manter outra cópia de cada guia.
 | Guia | Utilize para |
 | --- | --- |
 | [Serviço SQL e paginação](https://github.com/naldodj/hb.bridge/blob/main/docs/milestone3-sql.pt-BR.md) | Configurar perfis MSSQL/SQLite e páginas no SGBD. |
+| [Execução SQL e tabelas temporárias](https://github.com/naldodj/hb.bridge/blob/main/docs/sql-execution.pt-BR.md) | Executar comandos e popular tabelas do chamador por addons. |
 | [Dataset](https://github.com/naldodj/hb.bridge/blob/main/docs/dataset.pt-BR.md) | Ler headers/campos/linhas e percorrer páginas com posse explícita. |
 | [Contrato SQL tipado](https://github.com/naldodj/hb.bridge/blob/main/docs/typed-sql.pt-BR.md) | Informar parâmetros tipados e distinguir tipos de origem, transporte e lógicos, NULL e valores exatos. |
 | [Capacidades dos conectores](https://github.com/naldodj/hb.bridge/blob/main/docs/typed-sql-connectors.pt-BR.md) | Conferir bindings nativos e metadados dos resultados suportados. |

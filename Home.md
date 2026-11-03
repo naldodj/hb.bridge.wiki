@@ -25,6 +25,7 @@ it does not maintain another copy of each guide.
 | Guide | Use it to |
 | --- | --- |
 | [SQL service and pagination](https://github.com/naldodj/hb.bridge/blob/main/docs/milestone3-sql.md) | Configure MSSQL/SQLite profiles and database-side pages. |
+| [SQL execution and temporary tables](https://github.com/naldodj/hb.bridge/blob/main/docs/sql-execution.md) | Execute commands and populate caller-owned tables through addons. |
 | [Dataset](https://github.com/naldodj/hb.bridge/blob/main/docs/dataset.md) | Read headers/fields/rows and traverse pages with explicit ownership. |
 | [Typed SQL contract](https://github.com/naldodj/hb.bridge/blob/main/docs/typed-sql.md) | Supply typed parameters and distinguish source, wire and logical types, NULL and exact values. |
 | [Connector capabilities](https://github.com/naldodj/hb.bridge/blob/main/docs/typed-sql-connectors.md) | Inspect supported native bindings and result metadata. |
