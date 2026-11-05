@@ -38,8 +38,9 @@ it does not maintain another copy of each guide.
 
 | Guide | Use it to |
 | --- | --- |
-| [Architecture](https://github.com/naldodj/hb.bridge/blob/main/docs/architecture.md) | Understand the generic executor, caller business rules, one host and separate adapters. |
+| [Architecture](https://github.com/naldodj/hb.bridge/blob/main/docs/architecture.md) | Understand the generic executor, application addons, one host and separate adapters. |
 | [Service core and embedded NETIO](https://github.com/naldodj/hb.bridge/blob/main/docs/milestone1.md) | Follow the registry, host lifecycle, administration and native Harbour gateway. |
+| [Example addon bundle](https://github.com/naldodj/hb.bridge/blob/main/docs/addon-bundle.md) | Build one HRB and select registered actions while preserving independent addons. |
 | [Protheus TCP framing](https://github.com/naldodj/hb.bridge/blob/main/docs/milestone2-framing.md) | Understand HBBRIDGE/1, JSON/gzip, runtime capacities and planned transfer evolution. |
 | [HTTP/REST and web administration](https://github.com/naldodj/hb.bridge/blob/main/docs/http.md) | Configure hbhttpd, routes, gzip, send budgets and optional TLS. |
 | [Native NETIO transport](https://github.com/naldodj/hb.bridge/blob/main/src/hb/transports/netio/README.md) | Use native Harbour RPC/files and inspect upstream limits. |
@@ -56,6 +57,7 @@ it does not maintain another copy of each guide.
 | [Benchmarking](https://github.com/naldodj/hb.bridge/blob/main/docs/benchmarking.md) | Run measurements and compare the scope of client and server routes. |
 | [Benchmark evolution](https://github.com/naldodj/hb.bridge/blob/main/docs/benchmark-evolution.md) | Review proposed native C/Zig processors and environment extensions. |
 | [Visual benchmark](https://github.com/naldodj/hb.bridge/blob/main/src/tlpp/tests/protheus/hbbridge.benchmark.test/README.md) | Configure route selection, view charts and export results. |
+| [Turnover addon and drill-down](https://github.com/naldodj/hb.bridge/blob/main/docs/turnover-addon.md) | Inspect the controlled fixture, employee details and visual validation scope. |
 | [Reusable tests](https://github.com/naldodj/hb.bridge/blob/main/tests/README.md) | Find native, contract and integration suites. |
 | [Reproducible validation](https://github.com/naldodj/hb.bridge/blob/main/docs/validation/README.md) | Locate sanitized manifests and recreate runs from maintained sources. |
 

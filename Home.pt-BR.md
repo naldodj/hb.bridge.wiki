@@ -38,8 +38,9 @@ sem manter outra cópia de cada guia.
 
 | Guia | Utilize para |
 | --- | --- |
-| [Arquitetura](https://github.com/naldodj/hb.bridge/blob/main/docs/architecture.pt-BR.md) | Entender executor genérico, regras do chamador, host único e adaptadores separados. |
+| [Arquitetura](https://github.com/naldodj/hb.bridge/blob/main/docs/architecture.pt-BR.md) | Entender executor genérico, addons de aplicação, host único e adaptadores separados. |
 | [Núcleo de serviços e NETIO incorporado](https://github.com/naldodj/hb.bridge/blob/main/docs/milestone1.pt-BR.md) | Acompanhar registro, ciclo do host, administração e gateway Harbour nativo. |
+| [Pacote de addons de exemplo](https://github.com/naldodj/hb.bridge/blob/main/docs/addon-bundle.pt-BR.md) | Compilar um HRB e selecionar ações registradas, preservando addons independentes. |
 | [Enquadramento TCP Protheus](https://github.com/naldodj/hb.bridge/blob/main/docs/milestone2-framing.pt-BR.md) | Entender HBBRIDGE/1, JSON/gzip, capacidades do runtime e evolução da transferência. |
 | [HTTP/REST e administração web](https://github.com/naldodj/hb.bridge/blob/main/docs/http.pt-BR.md) | Configurar hbhttpd, rotas, gzip, orçamento de envio e TLS opcional. |
 | [Transporte NETIO nativo](https://github.com/naldodj/hb.bridge/blob/main/src/hb/transports/netio/README.pt-BR.md) | Utilizar RPC/arquivos Harbour nativos e conferir limites do upstream. |
@@ -56,6 +57,7 @@ sem manter outra cópia de cada guia.
 | [Benchmark](https://github.com/naldodj/hb.bridge/blob/main/docs/benchmarking.pt-BR.md) | Executar medições e comparar o escopo das rotas cliente e servidor. |
 | [Evolução do benchmark](https://github.com/naldodj/hb.bridge/blob/main/docs/benchmark-evolution.pt-BR.md) | Analisar processadores nativos C/Zig e extensões de ambiente propostos. |
 | [Benchmark visual](https://github.com/naldodj/hb.bridge/blob/main/src/tlpp/tests/protheus/hbbridge.benchmark.test/README.pt-BR.md) | Selecionar rotas, visualizar gráficos e exportar resultados. |
+| [Addon de turnover e drill-down](https://github.com/naldodj/hb.bridge/blob/main/docs/turnover-addon.pt-BR.md) | Consultar fixture controlada, detalhes dos funcionários e escopo de validação visual. |
 | [Testes reutilizáveis](https://github.com/naldodj/hb.bridge/blob/main/tests/README.pt-BR.md) | Localizar suítes nativas, de contrato e integração. |
 | [Validação reproduzível](https://github.com/naldodj/hb.bridge/blob/main/docs/validation/README.pt-BR.md) | Localizar manifests sanitizados e recriar rodadas a partir dos fontes mantidos. |
 
